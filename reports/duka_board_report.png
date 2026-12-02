@@ -1,0 +1,7 @@
+I used one tall, single-column page because the board reads on phones. It has a header with the Big Idea, five charts and the H2 recommendations. Every chart has an insight title calculated in code, labelled units and a source line. The charts are:
+
+Monthly revenue (line)
+Revenue by product (bar)
+Revenue by branch (bar)
+Revenue share by channel (bar)
+Laptops vs other products by month (stacked bar)
