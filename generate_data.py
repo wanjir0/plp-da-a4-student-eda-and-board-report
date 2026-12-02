@@ -1,4 +1,4 @@
-// student performance generator
+## ----student performance generator ------
 
 import numpy as np, pandas as pd
 
@@ -38,7 +38,7 @@ students.to_csv("student_performance.csv", index=False)
 
 
 
-// duka electronics
+##------ duka electronics ------
 
 import numpy as np
 
